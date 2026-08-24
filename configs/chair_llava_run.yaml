@@ -1,0 +1,17 @@
+engine: llava
+model_name: /path/to/llava_7B
+chair_cache: chair.pkl
+coco_root: /path/to/data/coco
+precision: bf16
+max_new_tokens: 32
+top_p: 1
+temperature: 0.05
+
+anchor_layer: 22
+tau-pos: 0.0
+tau-neg: 0.0
+lambda-inject: 1.0
+temp-w: 1.0
+eps: 1.0e-6
+output: path/to/output/chair_llava_run.json
+
