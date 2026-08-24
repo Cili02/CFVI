@@ -10,7 +10,7 @@ This repository provides the implementation of **CFVI**, a training-free inferen
 
 ```bash
 # Clone the repository
-git clone <repository-url>
+git clone https://github.com/Cili02/CFVI.git
 cd CFVI
 
 # Create and activate environment
